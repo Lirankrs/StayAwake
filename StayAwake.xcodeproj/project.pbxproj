@@ -1,0 +1,548 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C00100000000000000000001 /* StayAwakeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000001 /* StayAwakeApp.swift */; };
+		C00100000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000002 /* AppDelegate.swift */; };
+		C00100000000000000000003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000003 /* AppState.swift */; };
+		C00100000000000000000004 /* SleepAssertionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000004 /* SleepAssertionManager.swift */; };
+		C00100000000000000000005 /* LoginItemManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000005 /* LoginItemManager.swift */; };
+		C00100000000000000000006 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000006 /* AboutView.swift */; };
+		C00100000000000000000007 /* AwakeConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000008 /* AwakeConfiguration.swift */; };
+		C00100000000000000000008 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000009 /* Localization.swift */; };
+		C00100000000000000000009 /* GlobalHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010000000000000000000A /* GlobalHotKeyManager.swift */; };
+		C00200000000000000000001 /* AppStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00200000000000000000001 /* AppStateTests.swift */; };
+		C00200000000000000000002 /* SleepAssertionManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00200000000000000000002 /* SleepAssertionManagerTests.swift */; };
+		C00200000000000000000003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000003 /* AppState.swift */; };
+		C00200000000000000000004 /* SleepAssertionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000004 /* SleepAssertionManager.swift */; };
+		C00200000000000000000005 /* AwakeConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000008 /* AwakeConfiguration.swift */; };
+		C00200000000000000000006 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000009 /* Localization.swift */; };
+		C00300000000000000000001 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00300000000000000000001 /* IOKit.framework */; };
+		C00300000000000000000002 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00300000000000000000002 /* ServiceManagement.framework */; };
+		C00300000000000000000003 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00300000000000000000003 /* XCTest.framework */; };
+		C00300000000000000000004 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00300000000000000000001 /* IOKit.framework */; };
+		C00300000000000000000005 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00300000000000000000004 /* Carbon.framework */; };
+		C00400000000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0010000000000000000000B /* Assets.xcassets */; };
+		C00400000000000000000002 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000010 /* Localizable.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		G00100000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00100000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D00100000000000000000001;
+			remoteInfo = StayAwake;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B00100000000000000000001 /* StayAwakeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayAwakeApp.swift; sourceTree = "<group>"; };
+		B00100000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B00100000000000000000003 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B00100000000000000000004 /* SleepAssertionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepAssertionManager.swift; sourceTree = "<group>"; };
+		B00100000000000000000005 /* LoginItemManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemManager.swift; sourceTree = "<group>"; };
+		B00100000000000000000006 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		B00100000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B00100000000000000000008 /* AwakeConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AwakeConfiguration.swift; sourceTree = "<group>"; };
+		B00100000000000000000009 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		B0010000000000000000000A /* GlobalHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyManager.swift; sourceTree = "<group>"; };
+		B0010000000000000000000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0010000000000000000000C /* AppIcon-master.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon-master.png"; sourceTree = "<group>"; };
+		B0010000000000000000000D /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B0010000000000000000000E /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = he.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00200000000000000000001 /* AppStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStateTests.swift; sourceTree = "<group>"; };
+		B00200000000000000000002 /* SleepAssertionManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepAssertionManagerTests.swift; sourceTree = "<group>"; };
+		B00300000000000000000001 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		B00300000000000000000002 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		B00300000000000000000003 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		B00300000000000000000004 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		B00400000000000000000001 /* StayAwake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StayAwake.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00400000000000000000002 /* StayAwakeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StayAwakeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E00100000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00300000000000000000001 /* IOKit.framework in Frameworks */,
+				C00300000000000000000002 /* ServiceManagement.framework in Frameworks */,
+				C00300000000000000000005 /* Carbon.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00200000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00300000000000000000003 /* XCTest.framework in Frameworks */,
+				C00300000000000000000004 /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00200000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000003 /* StayAwake */,
+				A00200000000000000000007 /* StayAwakeTests */,
+				A00200000000000000000002 /* Frameworks */,
+				A00200000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00200000000000000000002 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B00300000000000000000001 /* IOKit.framework */,
+				B00300000000000000000002 /* ServiceManagement.framework */,
+				B00300000000000000000003 /* XCTest.framework */,
+				B00300000000000000000004 /* Carbon.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000003 /* StayAwake */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000001 /* StayAwakeApp.swift */,
+				B00100000000000000000002 /* AppDelegate.swift */,
+				B00100000000000000000003 /* AppState.swift */,
+				B00100000000000000000009 /* Localization.swift */,
+				A00200000000000000000009 /* Models */,
+				A00200000000000000000004 /* Services */,
+				A00200000000000000000005 /* Views */,
+				A00200000000000000000006 /* Resources */,
+			);
+			path = StayAwake;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000004 /* SleepAssertionManager.swift */,
+				B00100000000000000000005 /* LoginItemManager.swift */,
+				B0010000000000000000000A /* GlobalHotKeyManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000006 /* AboutView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000007 /* Info.plist */,
+				B0010000000000000000000B /* Assets.xcassets */,
+				B0010000000000000000000C /* AppIcon-master.png */,
+				B00100000000000000000010 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000007 /* StayAwakeTests */ = {
+			isa = PBXGroup;
+			children = (
+				B00200000000000000000001 /* AppStateTests.swift */,
+				B00200000000000000000002 /* SleepAssertionManagerTests.swift */,
+			);
+			path = StayAwakeTests;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00400000000000000000001 /* StayAwake.app */,
+				B00400000000000000000002 /* StayAwakeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00200000000000000000009 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000008 /* AwakeConfiguration.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D00100000000000000000001 /* StayAwake */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00100000000000000000002 /* Build configuration list for PBXNativeTarget "StayAwake" */;
+			buildPhases = (
+				E00100000000000000000001 /* Sources */,
+				E00100000000000000000002 /* Frameworks */,
+				E00100000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StayAwake;
+			productName = StayAwake;
+			productReference = B00400000000000000000001 /* StayAwake.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D00100000000000000000002 /* StayAwakeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00100000000000000000003 /* Build configuration list for PBXNativeTarget "StayAwakeTests" */;
+			buildPhases = (
+				E00200000000000000000001 /* Sources */,
+				E00200000000000000000002 /* Frameworks */,
+				E00200000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StayAwakeTests;
+			productName = StayAwakeTests;
+			productReference = B00400000000000000000002 /* StayAwakeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00100000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					D00100000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					D00100000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = D00100000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = F00100000000000000000001 /* Build configuration list for PBXProject "StayAwake" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				he,
+				Base,
+			);
+			mainGroup = A00200000000000000000001;
+			productRefGroup = A00200000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D00100000000000000000001 /* StayAwake */,
+				D00100000000000000000002 /* StayAwakeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E00100000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00400000000000000000001 /* Assets.xcassets in Resources */,
+				C00400000000000000000002 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00200000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E00100000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00100000000000000000001 /* StayAwakeApp.swift in Sources */,
+				C00100000000000000000002 /* AppDelegate.swift in Sources */,
+				C00100000000000000000003 /* AppState.swift in Sources */,
+				C00100000000000000000004 /* SleepAssertionManager.swift in Sources */,
+				C00100000000000000000005 /* LoginItemManager.swift in Sources */,
+				C00100000000000000000006 /* AboutView.swift in Sources */,
+				C00100000000000000000007 /* AwakeConfiguration.swift in Sources */,
+				C00100000000000000000008 /* Localization.swift in Sources */,
+				C00100000000000000000009 /* GlobalHotKeyManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00200000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00200000000000000000001 /* AppStateTests.swift in Sources */,
+				C00200000000000000000002 /* SleepAssertionManagerTests.swift in Sources */,
+				C00200000000000000000003 /* AppState.swift in Sources */,
+				C00200000000000000000004 /* SleepAssertionManager.swift in Sources */,
+				C00200000000000000000005 /* AwakeConfiguration.swift in Sources */,
+				C00200000000000000000006 /* Localization.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		B00100000000000000000010 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B0010000000000000000000D /* Localizable.strings */,
+				B0010000000000000000000E /* Localizable.strings */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin PBXTargetDependency section */
+		G00200000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D00100000000000000000001 /* StayAwake */;
+			targetProxy = G00100000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F00200000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F00200000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		F00200000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StayAwake/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirankrispin.StayAwake;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00200000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StayAwake/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirankrispin.StayAwake;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F00200000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirankrispin.StayAwakeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00200000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirankrispin.StayAwakeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F00100000000000000000001 /* Build configuration list for PBXProject "StayAwake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00200000000000000000001 /* Debug */,
+				F00200000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00100000000000000000002 /* Build configuration list for PBXNativeTarget "StayAwake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00200000000000000000003 /* Debug */,
+				F00200000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00100000000000000000003 /* Build configuration list for PBXNativeTarget "StayAwakeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00200000000000000000005 /* Debug */,
+				F00200000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00100000000000000000001 /* Project object */;
+}

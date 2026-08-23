@@ -1,0 +1,49 @@
+"status.off" = "Status: Off";
+"status.active.indefinite" = "Status: Active — No time limit";
+"status.active.remaining" = "Status: Active — %@ remaining";
+"time.lessThanMinute" = "<1 min";
+
+"action.keepAwake" = "Keep Awake";
+"action.allowSleep" = "Allow Sleep";
+"action.ok" = "OK";
+
+"menu.mode" = "Awake Mode";
+"menu.duration" = "Duration";
+"menu.launchAtLogin" = "Launch at Login";
+"menu.about" = "About StayAwake";
+"menu.quit" = "Quit StayAwake";
+
+"mode.display" = "Display & Mac";
+"mode.system" = "Mac Only (Display May Sleep)";
+
+"duration.indefinite" = "No Time Limit";
+"duration.thirtyMinutes" = "30 Minutes";
+"duration.oneHour" = "1 Hour";
+"duration.twoHours" = "2 Hours";
+"duration.untilEndOfDay" = "Until End of Day";
+
+"tooltip.active.display" = "StayAwake: Display and Mac sleep are prevented";
+"tooltip.active.system" = "StayAwake: Mac sleep is prevented; the display may sleep";
+"tooltip.inactive" = "StayAwake: Sleep is allowed";
+"tooltip.login.enabled" = "StayAwake will open automatically when you log in.";
+"tooltip.login.approval" = "Approval is required in System Settings > General > Login Items.";
+"tooltip.login.disabled" = "StayAwake will not open automatically.";
+"accessibility.active" = "StayAwake active";
+"accessibility.inactive" = "StayAwake inactive";
+
+"alert.assertion.title" = "Unable to Change Sleep Settings";
+"alert.login.title" = "Launch at Login";
+
+"error.assertion.create" = "StayAwake could not create a power assertion (IOKit error %@).";
+"error.assertion.release" = "StayAwake could not release its power assertion (IOKit error %@).";
+"error.assertion.inconsistent" = "macOS did not report an active power assertion.";
+"error.assertion.alreadyActive" = "A different StayAwake power assertion is already active.";
+"error.login.approval" = "Launch at Login is waiting for approval in System Settings > General > Login Items.";
+"error.login.enable" = "Launch at Login could not be enabled: %@";
+"error.login.disable" = "Launch at Login could not be disabled: %@";
+
+"about.windowTitle" = "About StayAwake";
+"about.description" = "A lightweight macOS utility that prevents unwanted sleep.";
+"about.version" = "Version %@";
+"about.noTracking" = "No analytics. No tracking.";
+"about.offline" = "No network connection required.";

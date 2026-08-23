@@ -1,0 +1,49 @@
+"status.off" = "מצב: כבוי";
+"status.active.indefinite" = "מצב: פעיל — ללא הגבלת זמן";
+"status.active.remaining" = "מצב: פעיל — נותרו %@";
+"time.lessThanMinute" = "פחות מדקה";
+
+"action.keepAwake" = "השאר ער";
+"action.allowSleep" = "אפשר שינה";
+"action.ok" = "אישור";
+
+"menu.mode" = "מצב ערנות";
+"menu.duration" = "משך זמן";
+"menu.launchAtLogin" = "הפעל בעת התחברות";
+"menu.about" = "אודות StayAwake";
+"menu.quit" = "צא מ־StayAwake";
+
+"mode.display" = "המסך וה־Mac";
+"mode.system" = "ה־Mac בלבד (המסך רשאי לישון)";
+
+"duration.indefinite" = "ללא הגבלת זמן";
+"duration.thirtyMinutes" = "30 דקות";
+"duration.oneHour" = "שעה";
+"duration.twoHours" = "שעתיים";
+"duration.untilEndOfDay" = "עד סוף היום";
+
+"tooltip.active.display" = "StayAwake: שינת המסך וה־Mac נמנעת";
+"tooltip.active.system" = "StayAwake: שינת ה־Mac נמנעת; המסך רשאי לישון";
+"tooltip.inactive" = "StayAwake: שינה מותרת";
+"tooltip.login.enabled" = "StayAwake ייפתח אוטומטית בעת ההתחברות.";
+"tooltip.login.approval" = "נדרש אישור בהגדרות המערכת > כללי > פריטי התחברות.";
+"tooltip.login.disabled" = "StayAwake לא ייפתח אוטומטית.";
+"accessibility.active" = "StayAwake פעיל";
+"accessibility.inactive" = "StayAwake כבוי";
+
+"alert.assertion.title" = "לא ניתן לשנות את הגדרות השינה";
+"alert.login.title" = "הפעלה בעת התחברות";
+
+"error.assertion.create" = "StayAwake לא הצליח ליצור הצהרת צריכת חשמל (שגיאת IOKit‏ %@).";
+"error.assertion.release" = "StayAwake לא הצליח לשחרר את הצהרת צריכת החשמל (שגיאת IOKit‏ %@).";
+"error.assertion.inconsistent" = "macOS לא דיווח על הצהרת צריכת חשמל פעילה.";
+"error.assertion.alreadyActive" = "הצהרת צריכת חשמל אחרת של StayAwake כבר פעילה.";
+"error.login.approval" = "הפעלה בעת התחברות ממתינה לאישור בהגדרות המערכת > כללי > פריטי התחברות.";
+"error.login.enable" = "לא ניתן להפעיל בעת התחברות: %@";
+"error.login.disable" = "לא ניתן לבטל הפעלה בעת התחברות: %@";
+
+"about.windowTitle" = "אודות StayAwake";
+"about.description" = "כלי macOS קליל שמונע שינה לא רצויה.";
+"about.version" = "גרסה %@";
+"about.noTracking" = "ללא אנליטיקה. ללא מעקב.";
+"about.offline" = "אין צורך בחיבור לרשת.";
